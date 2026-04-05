@@ -11,5 +11,9 @@ function substract(a,b){
     else
     return "Number a should be greater than b" 
 }
+function multiply(a,b){
+    return a*b
+}
+
 
 substract(10,3)
