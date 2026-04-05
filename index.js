@@ -4,3 +4,12 @@ function sum(a,b){
 sum(2,5)
 sum(10,23)
 sum(40,80)
+
+function substract(a,b){
+    if(a>b)
+    return a-b
+    else
+    return "Number a should be greater than b" 
+}
+
+substract(10,3)
