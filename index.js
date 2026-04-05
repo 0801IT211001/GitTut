@@ -16,5 +16,6 @@ function multiply(a,b){
 }
 
 multiply(10,3)
+multiply(20,3)
 
 substract(10,3)
